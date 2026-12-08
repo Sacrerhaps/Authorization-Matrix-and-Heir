@@ -1,6 +1,6 @@
 # Authorization Matrix & Heir
 
-[![tests](https://github.com/Sacrerhaps/authorization-matrix-heir/actions/workflows/tests.yml/badge.svg)](https://github.com/Sacrerhaps/authorization-matrix-heir/actions/workflows/tests.yml)
+[![tests](https://github.com/Sacrerhaps/Authorization-Matrix-and-Heir/actions/workflows/tests.yml/badge.svg)](https://github.com/Sacrerhaps/Authorization-Matrix-and-Heir/actions/workflows/tests.yml)
 
 A small TypeScript library for per-project, per-module permissions, plus a succession rule: if the owner stops showing up, a named heir takes over. It has no dependency on a database or a web framework.
 
